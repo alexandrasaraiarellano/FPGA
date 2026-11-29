@@ -1,9 +1,9 @@
 # Tiny Tapeout project information
 project:
-  title:        ""      # Project title
-  author:       ""      # Your name
+  title:        "Mini FPGA"      # Project title
+  author:       "Alexandra Arellano"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  ""      # One line description of what your project does
+  description:  "Este proyecto implementa una mini-FPGA reconfigurable de 4 entradas lógicas y 8 salidas construida a nivel de compuertas lógicas básicas (`AND`, `OR`, `NOT`, `NAND`, `NOR`, `XOR`)"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
 
@@ -23,24 +23,24 @@ project:
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: ""
-  ui[1]: ""
-  ui[2]: ""
-  ui[3]: ""
-  ui[4]: ""
-  ui[5]: ""
-  ui[6]: ""
-  ui[7]: ""
+  ui[0]: "Logic input A (LUT addr[0])"
+  ui[1]: "Logic input B (LUT addr[1])"
+  ui[2]: "Logic input C (LUT addr[2])"
+  ui[3]: "Logic input D (LUT addr[3])"
+  ui[4]: "prog_data (serial bitstream input)"
+  ui[5]: "prog_clk (configuration shift clock)"
+  ui[6]: "prog_load_en (enable bitstream shift)"
+  ui[7]: "Unused"
 
   # Outputs
-  uo[0]: ""
-  uo[1]: ""
-  uo[2]: ""
-  uo[3]: ""
-  uo[4]: ""
-  uo[5]: ""
-  uo[6]: ""
-  uo[7]: ""
+  uo[0]: "CLB 0 output"
+  uo[1]: "CLB 1 output"
+  uo[2]: "CLB 2 output"
+  uo[3]: "CLB 3 output"
+  uo[4]: "CLB 4 output"
+  uo[5]: "CLB 5 output"
+  uo[6]: "CLB 6 output"
+  uo[7]: "CLB 7 output"
 
   # Bidirectional pins
   uio[0]: ""
